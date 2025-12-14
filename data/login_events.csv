@@ -1,0 +1,10 @@
+timestamp,username,ip_address,status,hour,is_new_ip
+2025-01-01 02:12,admin,203.0.113.10,failed,2,yes
+2025-01-01 02:13,admin,203.0.113.10,failed,2,yes
+2025-01-01 02:14,admin,203.0.113.10,failed,2,yes
+2025-01-01 02:15,admin,203.0.113.10,failed,2,yes
+2025-01-01 02:16,admin,203.0.113.10,failed,2,yes
+2025-01-01 09:10,user1,10.0.0.5,success,9,no
+2025-01-01 09:15,user2,10.0.0.6,success,9,no
+2025-01-01 22:40,admin,198.51.100.25,failed,22,yes
+
