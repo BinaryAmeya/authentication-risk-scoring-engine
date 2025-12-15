@@ -1,94 +1,90 @@
-\# Authentication Risk Scoring Engine
+# Authentication Risk Scoring Engine
 
+## Overview
+The Authentication Risk Scoring Engine is a **defensive security system**
+designed to evaluate the **risk level of authentication attempts** using
+contextual and behavioral signals.
 
+This project models how **banks, fintech platforms, and large enterprises**
+decide whether a login attempt should be:
+- Allowed
+- Challenged
+- Blocked
+- Escalated for review
 
-\## Overview
+---
 
-This project implements a risk-based authentication decision engine
+## Problem Statement
+Traditional authentication systems rely heavily on static credentials
+(passwords, OTPs), which are insufficient against:
+- Credential stuffing
+- Account takeover (ATO)
+- Automated bot attacks
+- Location spoofing
 
-that evaluates login attempts using contextual security signals
+Modern systems require **risk-based authentication decisions**.
 
-instead of binary allow/deny logic.
+---
 
+## Core Risk Signals
+- User behavior patterns
+- Login frequency and velocity
+- Geolocation anomalies
+- Device reputation
+- Time-based anomalies
+- Historical user baseline
 
+---
 
-Risk-based authentication is widely used in modern IAM, fraud
-
-detection, and zero-trust systems.
-
+## Risk Scoring Model
 
 
 ---
 
-
-
-\## Problem Statement
-
-Traditional authentication systems rely on static rules that often
-
-generate false positives or miss subtle attack patterns. A
-
-risk-scoring approach allows security teams to make informed,
-
-context-aware decisions.
-
-
+## Decision Outcomes
+- LOW RISK → Allow authentication
+- MEDIUM RISK → Step-up authentication (MFA)
+- HIGH RISK → Block / alert / log
 
 ---
 
-
-
-\## Risk Factors Considered
-
-\- Account sensitivity (admin vs standard user)
-
-\- Authentication outcome (success/failure)
-
-\- Time-based access anomalies
-
-\- New or unfamiliar IP addresses
-
-
+## Design Principles
+- Zero-trust authentication
+- Explainable scoring (no black-box decisions)
+- Defensive-only logic
+- Audit-friendly outputs
 
 ---
 
-
-
-\## Output
-
-Each login event is assigned:
-
-\- Numerical risk score (0–100)
-
-\- Risk level (LOW / MEDIUM / HIGH)
-
-\- Human-readable reasoning
-
-
+## Intended Audience
+- IAM Engineers
+- Fraud Detection Engineers
+- Security Architects
+- CS students targeting enterprise security roles
 
 ---
 
-
-
-\## Why This Matters
-
-Risk-based scoring reflects real-world security decision-making and
-
-allows SOC teams to prioritize alerts effectively while minimizing
-
-noise.
-
-
+## What This Project Is NOT
+- Not credential cracking
+- Not brute-force tooling
+- Not bypassing authentication systems
 
 ---
 
+## Limitations
+- Simulated signals
+- Research-oriented
+- Offline scoring logic
 
+---
 
-\## Disclaimer
+## Future Enhancements
+- ML-based scoring
+- SIEM integration
+- Adaptive thresholds
+- Visualization dashboards
 
-All data is synthetic and used solely for educational and defensive
+---
 
-purposes.
-
-
-
+## License
+MIT License
